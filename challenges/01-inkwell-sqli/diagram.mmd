@@ -1,0 +1,26 @@
+flowchart TD
+    subgraph Recon
+        R1[Visit inkwell-05.vercel.app] --> R2[Read landing page]
+        R2 --> R3[Find /source.zip]
+        R3 --> R4[Download & analyze source]
+        R4 --> R5[Find f-string SQLi in /write]
+        R5 --> R6[Extract admin_id from schema.sql]
+    end
+
+    subgraph Exploit
+        E1[Register user] --> E2[POST /write with payload]
+        E2 --> E3[Payload: test' || SELECT body FROM entries WHERE author_id=admin_id || ']
+        E3 --> E4[DB executes INSERT with subquery]
+        E4 --> E5[Admin flag concatenated into our entry]
+    end
+
+    subgraph Exfiltration
+        X1[GET /journal] --> X2[Parse HTML for flag]
+        X2 --> X3[Extract heCTF{...}]
+    end
+
+    Recon --> Exploit --> Exfiltration
+
+    style Recon fill:#e1f5fe
+    style Exploit fill:#fff3e0
+    style Exfiltration fill:#e8f5e9

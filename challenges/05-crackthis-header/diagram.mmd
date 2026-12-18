@@ -1,0 +1,20 @@
+flowchart TD
+    subgraph Recon
+        R1[Visit login page] --> R2[View page source Ctrl+U]
+        R2 --> R3[Find base64 HTML comment]
+        R3 --> R4[Base64 decode]
+        R4 --> R5[ROT13 decode]
+        R5 --> R6[Extract: Developer-Access-Flag: true]
+    end
+
+    subgraph Exploit
+        E1[POST /login] --> E2[Header: Developer-Access-Flag: true]
+        E2 --> E3[Body: admin@developer.company.com + empty password]
+        E3 --> E4[Server validates header]
+        E4 --> E5[Returns flag in JSON]
+    end
+
+    Recon --> Exploit
+
+    style Recon fill:#e1f5fe
+    style Exploit fill:#fff3e0

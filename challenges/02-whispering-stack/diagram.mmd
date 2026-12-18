@@ -1,0 +1,33 @@
+flowchart TD
+    subgraph Extraction
+        E1[Load PCAP in scapy] --> E2[Parse DNS queries]
+        E2 --> E3[Extract 28 subdomains]
+        E3 --> E4[Base64url decode → 76 bytes]
+        
+        E1 --> E5[Find ICMP packet]
+        E5 --> E6[Extract 12-byte payload]
+        
+        E1 --> E7[Find TCP URG packet]
+        E7 --> E8[Extract 4-byte 'insp']
+        
+        E1 --> E9[Parse TLS handshake]
+        E9 --> E10[Extract client_random 32B]
+        E9 --> E11[Extract master_secret 48B]
+    end
+
+    subgraph Hypothesis
+        H1[DNS data = encrypted flag] --> H2[Other channels = key material]
+        H2 --> H3[XOR combination decrypts]
+    end
+
+    subgraph Attack
+        A1[Try all key combinations] --> A2[Try all offset permutations]
+        A2 --> A3[Score output by printability]
+        A3 --> A4[Look for heCTF{ prefix]
+    end
+
+    Extraction --> Hypothesis --> Attack
+
+    style Extraction fill:#e1f5fe
+    style Hypothesis fill:#f3e5f5
+    style Attack fill:#fff3e0

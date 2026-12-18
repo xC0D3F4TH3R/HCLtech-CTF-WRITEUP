@@ -1,0 +1,27 @@
+flowchart TD
+    subgraph Recon
+        R1[Visit challenge page] --> R2[Analyze form]
+        R2 --> R3[Submit test creds]
+        R3 --> R4[Observe whispers]
+        R4 --> R5[Catalog GoT recognition]
+    end
+
+    subgraph Analysis
+        A1[Whispers = server knowledge] --> A2[No client JS]
+        A2 --> A3[X-Vercel-Id = random]
+        A3 --> A4[Flag likely on success]
+    end
+
+    subgraph Exploitation
+        E1[GoT lore brute force] --> E2[Admin/default creds]
+        E2 --> E3[Flag-format creds]
+        E3 --> E4[Header injection]
+        E4 --> E5[SQLi/XSS probes]
+        E5 --> E6[Timing tests]
+    end
+
+    Recon --> Analysis --> Exploitation
+
+    style Recon fill:#e1f5fe
+    style Analysis fill:#f3e5f5
+    style Exploitation fill:#fff3e0

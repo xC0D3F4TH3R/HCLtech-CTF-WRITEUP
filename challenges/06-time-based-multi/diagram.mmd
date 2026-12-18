@@ -1,0 +1,27 @@
+flowchart TD
+    subgraph Recon
+        R1[Visit GitHub Pages] --> R2[Enumerate pages]
+        R2 --> R3[Find /secret]
+        R3 --> R4[Find /hidden/file.css]
+        R4 --> R5[Check all sources]
+        R5 --> R6[No flag found]
+    end
+
+    subgraph Hypothesis
+        H1[Time-based = client JS check] --> H2[Time-based = repo deploy schedule]
+        H2 --> H3[Time-based = CSS animation]
+        H3 --> H4[Flag in repo metadata]
+    end
+
+    subgraph Testing
+        T1[System time manipulation] --> T2[Repo monitoring]
+        T2 --> T3[GitHub Actions check]
+        T3 --> T4[CSS deep inspection]
+        T4 --> T5[Header analysis]
+    end
+
+    Recon --> Hypothesis --> Testing
+
+    style Recon fill:#e1f5fe
+    style Hypothesis fill:#f3e5f5
+    style Testing fill:#fff3e0

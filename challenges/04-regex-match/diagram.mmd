@@ -1,0 +1,26 @@
+flowchart TD
+    subgraph Recon
+        R1[Visit challenge page] --> R2[Click 'Show Pattern']
+        R2 --> R3[Extract base64 from DOM]
+        R3 --> R4[Decode base64 → decoy regex]
+        R4 --> R5[Test decoy locally - matches]
+    end
+
+    subgraph Pivot
+        P1[Submit decoy match to server] --> P2[Server REJECTS]
+        P2 --> P3[Realize client != server]
+        P3 --> P4[Probe hidden endpoints]
+        P4 --> P5[GET /pattern → real regex]
+    end
+
+    subgraph Exploit
+        E1[Analyze real regex: ^heCTF{...}$] --> E2[Craft minimal valid input]
+        E2 --> E3[POST /check with valid input]
+        E3 --> E4[Server returns flag]
+    end
+
+    Recon --> Pivot --> Exploit
+
+    style Recon fill:#e1f5fe
+    style Pivot fill:#f3e5f5
+    style Exploit fill:#fff3e0
