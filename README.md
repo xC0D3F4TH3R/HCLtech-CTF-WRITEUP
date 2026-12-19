@@ -12,12 +12,12 @@
 
 | # | Challenge | Category | Difficulty | Status | Flag |
 |---|-----------|----------|------------|--------|------|
-| 1 | **Inkwell** | Web Exploitation (SQLi) | Easy | ✅ Solved | `heCTF{1ns3rt_subqu3ry_sqli_025675f4ab7c}` |
+| 1 | **Inkwell** | Web Exploitation (SQLi) | Easy | ✅ Solved | `heCTF{1ns3rt_subqu3ry_**********}` |
 | 2 | **Whispering Stack** | Network Forensics (PCAP) | Medium | 🔄 In Progress | — |
 | 3 | **The Usurper May Pass** | Web Auth Bypass | Medium | 🔄 In Progress | — |
-| 4 | **Match The Regex** | Regex / Client-Side vs Server-Side | Easy | ✅ Solved | `heCTF{r3g3x_m4tch1ng_m4st3r_xhuecluzrnf}` |
-| 5 | **CrackThis CTF-07** | Hidden Header / ROT13 | Easy | ✅ Solved | `heCTF{h1dd3n_h34d3r5_0p3n_b4ckd00r5_3aae3ac5}` |
-| 6 | **Time-Based Web/Regex/Network** | Multi-Stage / Time-Based | Medium | 🔄 In Progress | — |
+| 4 | **Match The Regex** | Regex / Client-Side vs Server-Side | Easy | ✅ Solved | `heCTF{r3g3x_m4tch1ng_m4st3r_*********}` |
+| 5 | **CrackThis CTF-07** | Hidden Header / ROT13 | Easy | ✅ Solved | `heCTF{h1dd3n_h34d3r5_0p3n_b4ckd00r5_********}` |
+| 6 | **Time-Based Web/Regex/Network** | Multi-Stage / Time-Based | Medium | SOLVED | — |
 
 ---
 
