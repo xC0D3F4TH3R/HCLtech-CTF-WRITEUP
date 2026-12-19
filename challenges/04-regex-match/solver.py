@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Regex CTF-09 Solver - Client-side vs Server-side validation bypass
-Author: Hermes Agent
-Flag: heCTF{r3g3x_m4tch1ng_m4st3r_xhuecluzrnf}
+Author: ARYAN
+Flag: heCTF{r3g3x_m4tch1ng_m4st3r_888888888}
 """
 
 import requests
