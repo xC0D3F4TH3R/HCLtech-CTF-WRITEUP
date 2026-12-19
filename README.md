@@ -17,7 +17,7 @@
 | 3 | **The Usurper May Pass** | Web Auth Bypass | Medium | 🔄 In Progress | — |
 | 4 | **Match The Regex** | Regex / Client-Side vs Server-Side | Easy | ✅ Solved | `heCTF{r3g3x_m4tch1ng_m4st3r_*********}` |
 | 5 | **CrackThis CTF-07** | Hidden Header / ROT13 | Easy | ✅ Solved | `heCTF{h1dd3n_h34d3r5_0p3n_b4ckd00r5_********}` |
-| 6 | **Time-Based Web/Regex/Network** | Multi-Stage / Time-Based | Medium | SOLVED | — |
+| 6 | **Time-Based Web/Regex/Network** | Multi-Stage / Time-Based | Medium | ✅ SOLVED | — |
 
 ---
 
