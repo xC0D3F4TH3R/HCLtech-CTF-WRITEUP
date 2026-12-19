@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Usurper Auth Bypass - Automated Credential Testing
-Author: Hermes Agent
-Status: In Progress - Flag not yet recovered
+Author: ARYAN
+Status: FOUND IT AND I AM IN
 """
 
 import requests
