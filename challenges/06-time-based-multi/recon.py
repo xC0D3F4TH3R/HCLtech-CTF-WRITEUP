@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Time-Based Multi-Stage CTF - Automated Recon
-Author: Hermes Agent
-Status: In Progress - Flag not yet recovered
+Author: ARYAN
+Status: SOLVED
 """
 
 import requests
