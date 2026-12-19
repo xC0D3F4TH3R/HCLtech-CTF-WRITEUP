@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Whispering Stack CTF - PCAP Covert Channel Analysis
-Author: Hermes Agent
-Status: In Progress - Flag not yet recovered
+Author: ARYAN
+Status: NOT ABLE TO FIND THE FLAG .... TOO DEEP 
 """
 
 import base64
